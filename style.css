@@ -1,0 +1,67 @@
+*{
+margin:0 ;
+padding: 0;
+}
+
+body{
+background-color: rgb(101, 231, 210);
+display: grid;
+justify-content: center;
+ align-items: center;
+height: 100vh;
+margin: 0;
+font-family: Arial, sans-serif;
+color: white;
+    }
+
+    .form-container {
+      background-color:transparent; /* Change box color here */
+      padding: 30px;
+      border-radius: 10px;
+      color: white;
+      box-shadow: 0 0 15px rgba(91, 107, 199, 0.3);
+      width: 300px;
+    }
+
+    h1 {
+      font-size: 40px;
+      color: orange;
+      text-align: center;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="submit"] {
+      background-color: #FFA500;
+      color: white;
+      font-size: 18px;
+      padding: 10px 20px;
+      border-radius: 5px;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #e69500;
+    }
+
+    .error {
+      color: red;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    .success {
+      color: green;
+      margin-top: 10px;
+      text-align: center;
+    }
+  
